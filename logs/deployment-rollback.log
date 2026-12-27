@@ -1,0 +1,18 @@
+[2026-12-27 14:14:48] Starting deployment simulation.
+[2026-12-27 14:14:48] Attempting deployment of Version 2.
+[2026-12-27 14:14:48] Version 2 copied to active deployment.
+[2026-12-27 14:14:48] FAIL: duration_seconds cannot be negative in row 2.
+[2026-12-27 14:14:48] Version 2 validation failed.
+[2026-12-27 14:14:48] Starting rollback to Version 1.
+[2026-12-27 14:14:49] PASS: CSV validation successful.
+[2026-12-27 14:14:49] Records validated: 24
+[2026-12-27 14:14:49] Rollback successful. Version 1 is active.
+[2026-12-27 14:35:20] Starting deployment simulation.
+[2026-12-27 14:35:20] Attempting deployment of Version 2.
+[2026-12-27 14:35:20] Version 2 copied to active deployment.
+[2026-12-27 14:35:20] FAIL: duration_seconds cannot be negative in row 2.
+[2026-12-27 14:35:20] Version 2 validation failed.
+[2026-12-27 14:35:20] Starting rollback to Version 1.
+[2026-12-27 14:35:20] PASS: CSV validation successful.
+[2026-12-27 14:35:20] Records validated: 24
+[2026-12-27 14:35:20] Rollback successful. Version 1 is active.

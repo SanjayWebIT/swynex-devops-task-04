@@ -1,0 +1,4 @@
+test_id,test_case,expected_result,observed_result,exit_code,pass_fail,evidence
+T01,Normal CSV with 24 records,PASS,CSV validation successful - 24 records,0,PASS,normal-validation
+T02,Empty CSV input,FAIL,CSV file is empty,1,PASS,empty-validation
+T03,Negative duration constraint,FAIL,duration_seconds cannot be negative in row 2,1,PASS,invalid-validation
